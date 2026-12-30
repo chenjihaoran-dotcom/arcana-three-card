@@ -1,0 +1,22 @@
+{
+  "name": "arcana-three-card",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/check.cjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.2.1",
+    "esbuild": "0.27.3",
+    "postcss": "8.5.25",
+    "tailwindcss": "4.2.1"
+  }
+}
